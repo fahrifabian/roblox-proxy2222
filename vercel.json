@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "api/gamepasses.js": {
+      "maxDuration": 10
+    }
+  }
+}
